@@ -1,25 +1,25 @@
 class Kiss < Formula
   desc "kiss: a fast, minimal terminal coding agent"
   homepage "https://github.com/racetozero/kiss"
-  version "0.0.48"
+  version "0.0.50"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/racetozero/kiss/releases/download/v0.0.48/kiss-aarch64-apple-darwin.tar.gz"
-      sha256 "a82f5d45d89469c8d3b29883fe3e7d9550bcc942f168430dfefd1b61bcd83fcb"
+      url "https://github.com/racetozero/kiss/releases/download/v0.0.50/kiss-aarch64-apple-darwin.tar.gz"
+      sha256 "8269a454ba2b8df090d27a3f40d50031ad5961a64d8adfbbea85a47888e40422"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/racetozero/kiss/releases/download/v0.0.48/kiss-x86_64-apple-darwin.tar.gz"
-      sha256 "b2931e3ca9c1d9cbe2dc30d5c6c051446b8003de8b7d921804eff76a1eefcd83"
+      url "https://github.com/racetozero/kiss/releases/download/v0.0.50/kiss-x86_64-apple-darwin.tar.gz"
+      sha256 "390929563925083a3fe0036702b8cf32503ffaa4fa026c1d951062d7b3a90c2f"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/racetozero/kiss/releases/download/v0.0.48/kiss-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "bad9f39189700d6a4f9bb674453cabfed1a0b8124b363e370903c4297a9ae7b5"
+      url "https://github.com/racetozero/kiss/releases/download/v0.0.50/kiss-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "3434a522e66ebe36c24687261971e4c9d8429b71e366dbb6a35df90b76b752d5"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/racetozero/kiss/releases/download/v0.0.48/kiss-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "ca520320f1e9dacf1bf76db4ccb9c50ec1011ffab204bdb1df071367411badd5"
+      url "https://github.com/racetozero/kiss/releases/download/v0.0.50/kiss-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "2da9dbc84e0a57027f3bbdc68a7b2a28ed8c1d2b9cf85e404789fdfee30f891a"
     end
   end
   license "MIT"
