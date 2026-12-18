@@ -1,25 +1,25 @@
 class Ferment < Formula
   desc "ferment: a very fast drop-in replacement for Homebrew"
   homepage "https://github.com/racetozero/ferment"
-  version "0.0.1"
+  version "0.0.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/racetozero/ferment/releases/download/v0.0.1/ferment-aarch64-apple-darwin.tar.gz"
-      sha256 "43629bb0f0c6da83969ffd30a30a2eb1adc3f467bafc8a981328a6dceeb81691"
+      url "https://github.com/racetozero/ferment/releases/download/v0.0.2/ferment-aarch64-apple-darwin.tar.gz"
+      sha256 "282cf3517a8e1a681a870bdfd4e2f75fb655ca011f9cd08dff3f92d1c939ca80"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/racetozero/ferment/releases/download/v0.0.1/ferment-x86_64-apple-darwin.tar.gz"
-      sha256 "30cf4513f30fc7f0c9d6d751071fe208ee7ecac7e18116d986b22d79c60b8e5d"
+      url "https://github.com/racetozero/ferment/releases/download/v0.0.2/ferment-x86_64-apple-darwin.tar.gz"
+      sha256 "cf309da08d7f36d1e005eb539fda1428315f5fd7480ca48d51938aeb24afcd19"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/racetozero/ferment/releases/download/v0.0.1/ferment-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "864f2bd257595f92847c4f968d52763a8768cb14e9ee84ef84fcd7ede3515737"
+      url "https://github.com/racetozero/ferment/releases/download/v0.0.2/ferment-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "a7b35300891f0f65557ce882d09808272927a6f6d702c515400b6c60a292961f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/racetozero/ferment/releases/download/v0.0.1/ferment-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "a0ed6334ab27b3d73d3781492f00a4dcbbcca8465839e2e5159c40604dcfbb99"
+      url "https://github.com/racetozero/ferment/releases/download/v0.0.2/ferment-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "d343bb9d114ee9c495f8eb86dd82f57b803971220d9c05401fe40ebff5172e36"
     end
   end
   license "MIT"
